@@ -1,0 +1,14 @@
+
+h1 {
+    color: #00a800;
+    animation: color-change 3s infinite; 
+    font-size: 24px;
+    font-family: Georgia, serif;
+}
+
+
+@keyframes color-change {
+  0%   { color: blue; }
+  50%  { color: red; }
+  100% { color: blue; }
+} 
